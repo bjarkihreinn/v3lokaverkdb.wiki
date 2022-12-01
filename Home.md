@@ -6,3 +6,6 @@ var að reyna skilja mqtt
 
 11.29
 var að nota vatnsdæluna og reyna að skilja mqtt
+
+12.1
+búinn að fá allt til að virka þarf bara að setja saman
